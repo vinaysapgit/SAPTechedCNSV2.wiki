@@ -31,4 +31,37 @@ The hands-on session will involve two exercises.
 3. Once the app is created, you can see the UI Canvas.
 <img width="1510" alt="image" src="https://user-images.githubusercontent.com/114897342/196339150-fa111a23-279e-42a9-97af-444d050cece5.png">
 
-4. Go to the "AUTH" tab
+4. Go to the Auth tab to enable Authentication. Click Enable Authentication.
+![image](https://user-images.githubusercontent.com/114897342/196342880-5c778529-ffb1-4a6e-bdbe-02a4ec4d47e2.png)
+
+5. All the available authentication methods are displayed. Choose SAP BTP authentication from the authentication methods.
+![image](https://user-images.githubusercontent.com/114897342/196342946-739e808e-8150-43f3-8995-c0161e20f64b.png)
+
+6. A pop-up similar to the one below is displayed.
+![image](https://user-images.githubusercontent.com/114897342/196343083-60d9ebc1-6c3a-42b8-994d-23b2ee00496c.png)
+
+7. Click OK.
+![image](https://user-images.githubusercontent.com/114897342/196343154-852ad308-8b54-41d9-865c-89e7adb10011.png)
+
+8. Click Only Web in BPT configuration and the Save BTP Configuration button.
+![image](https://user-images.githubusercontent.com/114897342/196343237-b996fa5b-9ec1-4ba4-9e4c-5281f38ac93a.png)
+
+9. Navigate to the Data tab, Integrate with SAP Service and Sales Cloud Version 2 using BTP destinations and REST API content in your SAP AppGyver App. Select the ADD INTEGRATION.
+![image](https://user-images.githubusercontent.com/114897342/196343422-3a667025-c976-43cb-8938-13e2cfbf66d0.png)
+
+10. On the Add Integration page, click BTP DESTINATIONS.
+![image](https://user-images.githubusercontent.com/114897342/196343467-a42dc73c-09b9-4a0b-aed5-566698ef06b9.png)
+
+11. You will see a list of BTP Destinations.Note: BTP Destinations listed here are the destinations to your own SAP Service and Sales Cloud Version 2 API destination as it is set up on the BTP sub-account by the SAP AppGyver support team when the SAP Service and Sales Cloud Version 2 system is provisioned.
+<img width="1494" alt="image" src="https://user-images.githubusercontent.com/114897342/196343633-48aadb73-2d9a-4216-9842-a627a11c584f.png">
+
+12. Click on S4HANACLUD_SO AND S4HANACLOUD_CUSTRETURNS
+<img width="1501" alt="image" src="https://user-images.githubusercontent.com/114897342/196344105-1f9e788d-1e04-460b-b3fd-72ad09339758.png">
+<img width="1502" alt="image" src="https://user-images.githubusercontent.com/114897342/196344152-cd6dbb6f-7d37-4bea-ace1-c8909159c5a7.png">
+
+13. Click on UI Canvas and go to Market Place
+
+
+
+
+
