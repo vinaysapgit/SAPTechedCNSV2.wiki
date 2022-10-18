@@ -10,5 +10,9 @@ The hands-on session will involve two exercises.
 * Embed a pre-delivered Mashup in SAP Sales and Service Cloud Version 2 
 
 
-## Design and Develop extension in AppGyver and Embed as Mash up in SAP Sales and Service Cloud Version 2 
+## Design and Develop an extension in AppGyver and Embed it as Mash up in SAP Sales and Service Cloud Version 2 
+
+1. log in to SAP Service Cloud Version 2 or SAP Sales Cloud Version 2.
+
+2. Navigate to the app switcher, and choose AppGyver.
 
