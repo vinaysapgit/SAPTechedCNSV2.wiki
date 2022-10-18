@@ -16,3 +16,4 @@ The hands-on session will involve two exercises.
 
 2. Navigate to the app switcher, and choose AppGyver.
 
+![AppSwitcher](https://user-images.githubusercontent.com/114897342/196336426-951f9368-cffa-4fc0-b772-32e13fbd8616.gif)
