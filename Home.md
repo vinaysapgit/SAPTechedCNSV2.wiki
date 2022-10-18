@@ -138,7 +138,8 @@ Click on SAVE
 37. Drag and Drop the Row and set the layout as 7 Cells
 ![image](https://user-images.githubusercontent.com/114897342/196400979-ce55bb82-428f-451d-957f-9d379c829fea.png)
 
-38. Drag and Drop "List Section Header" in each of these cells as show below
+38. Drag and Drop "List Section Header" in each of these cells as shown below
+![image](https://user-images.githubusercontent.com/114897342/196405356-78b1544b-9a48-4e72-bc5a-7e033ddadd72.png)
 
 
 
