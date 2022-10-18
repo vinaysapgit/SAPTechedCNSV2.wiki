@@ -147,6 +147,39 @@ Click on SAVE
 40. Drag and Drop the Link button inside the first container and List Item in rest of the 6 items
 ![image](https://user-images.githubusercontent.com/114897342/196406904-9868e6fe-376c-44f1-89df-d314023cf991.png)
 
+41. Go to Variables and then click on DATA VARIABLES.One for the Service Order and One for the Customer's Return
+<img width="1508" alt="image" src="https://user-images.githubusercontent.com/114897342/196407213-aa09a4be-b1e3-4708-93ab-23a0119a1201.png">
+
+42. Choose the Service Order Data Variable and Click on Filter Condition 
+<img width="858" alt="image" src="https://user-images.githubusercontent.com/114897342/196407533-f535bc65-c5ca-4600-8f87-756c13d84acd.png">
+Repeat the above step for the Customer Return as well.
+
+43. Go to the Row of the List Item and bind individual fields as shown below
+
+Service Order list item:
+<img width="857" alt="image" src="https://user-images.githubusercontent.com/114897342/196407999-4fb530c5-d4c1-4bb4-896b-abe58b002f4f.png">
+
+Description: 
+<img width="852" alt="image" src="https://user-images.githubusercontent.com/114897342/196408078-e6631f86-b8cb-469d-ab2d-aa8cf52c2525.png">
+
+Net Value:
+<img width="1222" alt="image" src="https://user-images.githubusercontent.com/114897342/196408198-9956505d-6846-4531-b82e-034aafb63151.png">
+
+Requested Start Date: 
+<img width="1186" alt="image" src="https://user-images.githubusercontent.com/114897342/196408297-deaae91c-c644-42a2-bc96-51bf82bd19fe.png">
+
+Requested End Date:
+<img width="1198" alt="image" src="https://user-images.githubusercontent.com/114897342/196408368-6275add8-dfb2-42bf-991e-998ba480167e.png">
+
+Order Status:
+<img width="1199" alt="image" src="https://user-images.githubusercontent.com/114897342/196408459-4e924b0d-4e9f-4d58-8369-56bb87b8c4d8.png">
+
+Release Status:
+<img width="1208" alt="image" src="https://user-images.githubusercontent.com/114897342/196408533-d0e880b0-57d1-4fb0-9984-d07c3408fde7.png">
+
+ 
+
+44. 
 
 
 
