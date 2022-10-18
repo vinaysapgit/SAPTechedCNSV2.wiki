@@ -60,8 +60,25 @@ The hands-on session will involve two exercises.
 <img width="1502" alt="image" src="https://user-images.githubusercontent.com/114897342/196344152-cd6dbb6f-7d37-4bea-ace1-c8909159c5a7.png">
 
 13. Click on UI Canvas and go to Market Place
+![image](https://user-images.githubusercontent.com/114897342/196349784-093f4794-cbdf-4865-8757-4579e5f1d03a.png)
 
+14. Search for "Soft tabs"
+![image](https://user-images.githubusercontent.com/114897342/196350050-989661cc-0843-47f1-a9c4-d64f798beb43.png)
 
+15. Click on the "Soft tab" and INSTALL
+![image](https://user-images.githubusercontent.com/114897342/196350230-c1624871-1728-4c73-8015-ce8f8ea6736f.png)
+
+16. You can now see "Soft tabs" in the Installed
+![image](https://user-images.githubusercontent.com/114897342/196350825-12e6f390-cd16-4130-af24-d4a338ecd389.png)
+Click on SAVE
+
+17. Remove "Headline" and Text "Lorem ipsum dolor sit amet, consetetur sadipscing elitr"
+![image](https://user-images.githubusercontent.com/114897342/196351162-d74b5473-a782-4be2-96c5-edcf9a1d1454.png)
+
+18. Pull "Soft tabs" on the UI Canvas
+![image](https://user-images.githubusercontent.com/114897342/196351564-63efff88-01ef-412c-8057-4909de96e637.png)
+
+19. Click on VARIABLES
 
 
 
