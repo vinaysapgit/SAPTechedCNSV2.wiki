@@ -141,6 +141,14 @@ Click on SAVE
 38. Drag and Drop "List Section Header" in each of these cells as shown below
 ![image](https://user-images.githubusercontent.com/114897342/196405356-78b1544b-9a48-4e72-bc5a-7e033ddadd72.png)
 
+39. Search for "Link Button" in the marketplace and Install 
+![image](https://user-images.githubusercontent.com/114897342/196405978-54e364ac-451d-4154-b218-29b266051d0b.png)
+
+40. Drag and Drop the Link button inside the first container and List Item in rest of the 6 items
+![image](https://user-images.githubusercontent.com/114897342/196406904-9868e6fe-376c-44f1-89df-d314023cf991.png)
+
+
+
 
 
 
