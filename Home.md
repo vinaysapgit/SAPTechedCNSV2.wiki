@@ -177,9 +177,8 @@ Order Status:
 Release Status:
 <img width="1208" alt="image" src="https://user-images.githubusercontent.com/114897342/196408533-d0e880b0-57d1-4fb0-9984-d07c3408fde7.png">
 
- 
+44. Repeat steps 36 to 43 to Customer Returns. 
 
-44. 
 
 
 
