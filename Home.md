@@ -76,9 +76,25 @@ Click on SAVE
 ![image](https://user-images.githubusercontent.com/114897342/196351162-d74b5473-a782-4be2-96c5-edcf9a1d1454.png)
 
 18. Pull "Soft tabs" on the UI Canvas
-![image](https://user-images.githubusercontent.com/114897342/196351564-63efff88-01ef-412c-8057-4909de96e637.png)
+![image](https://user-images.githubusercontent.com/114897342/196352118-f7316905-fb2a-4d79-a4e8-f85cce462262.png)
+
 
 19. Click on VARIABLES
+![image](https://user-images.githubusercontent.com/114897342/196352299-a15f567a-5126-4f55-bba2-85be234c1da0.png)
+
+
+20. Go to PAGE VARIABLES and Click on "ADD PAGE VARIABLE" 
+![image](https://user-images.githubusercontent.com/114897342/196356117-92515220-d4ed-4e10-9124-3e26800e8d30.png)
+
+
+21. Rename "variable 1" to "orders", Variable value type = "List" and List Item Type = "Object"
+![image](https://user-images.githubusercontent.com/114897342/196356409-3b278e0a-5c97-4c54-8b6c-583e939e45fd.png)
+
+22. Add New Property as "label"
+![image](https://user-images.githubusercontent.com/114897342/196356812-d075ed97-0300-48ff-9f1d-1a5930bf1a40.png)
+
+
+
 
 
 
