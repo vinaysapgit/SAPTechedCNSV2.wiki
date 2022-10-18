@@ -93,6 +93,67 @@ Click on SAVE
 22. Add New Property as "label"
 ![image](https://user-images.githubusercontent.com/114897342/196356812-d075ed97-0300-48ff-9f1d-1a5930bf1a40.png)
 
+23. Add Initial value and Click SAVE
+![image](https://user-images.githubusercontent.com/114897342/196358489-0ce26026-b204-44d5-a914-276cc717dafd.png)
+
+24. Add one more Page Variable and rename it to selected_tab and Click SAVE
+![image](https://user-images.githubusercontent.com/114897342/196359354-450cde49-2822-4d13-b304-2d2fa8971501.png)
+
+25. Go back to the View and Click on Tabs in Properties
+![image](https://user-images.githubusercontent.com/114897342/196359772-59ec267d-da26-4088-853c-f92655f830ae.png)
+
+26. Bind it with the Page variable "orders"
+![image](https://user-images.githubusercontent.com/114897342/196360117-1e49c158-ff85-4b5c-8f26-3474e657de7a.png)
+
+27. Add Logic to "Soft tabs 1"
+![image](https://user-images.githubusercontent.com/114897342/196360792-78a4a6e9-7a8b-495e-8474-b7475b3d894c.png)
+
+28. Drag "Recieve event" into LOGIC and go to Event Source
+![image](https://user-images.githubusercontent.com/114897342/196361121-f05a2fa9-ba77-4231-b71d-21f3ce49aed6.png)
+
+29. Set page variable and connect Event to Page variable
+![image](https://user-images.githubusercontent.com/114897342/196361608-5381eb23-5c7b-44dc-9b70-0e73accea59b.png)
+
+30. Choose a Variable name 
+![image](https://user-images.githubusercontent.com/114897342/196361796-821c4491-4718-481d-bb4c-acaa89bd466e.png)
+
+31. Choose the Assigned value
+![image](https://user-images.githubusercontent.com/114897342/196362016-d5d8bf82-2ccb-4989-97d2-9ee3b3299a5b.png)
+
+32. Drag and Drop "Input Field" into the UI Canvas
+![image](https://user-images.githubusercontent.com/114897342/196362661-fd840d82-6c3c-4e42-a86f-c639e5ac042c.png)
+
+33. Go to Variables and add App Variable
+![image](https://user-images.githubusercontent.com/114897342/196397455-2d32171c-fcc0-48af-9bed-c6d951fd9813.png)
+
+34. Drag and Drop the container and Rename it as Service Orders
+![image](https://user-images.githubusercontent.com/114897342/196400015-d851919a-8aa9-4004-999b-297bff2b8420.png)
+
+35. Set Visible property with the following formula
+<img width="1234" alt="image" src="https://user-images.githubusercontent.com/114897342/196400344-fc777240-c247-4f8f-8dbf-c51b5ce97460.png">
+
+36. Drag and Drop Text inside the container and rename it as Service Order
+![image](https://user-images.githubusercontent.com/114897342/196400685-7ede93b3-8415-40ef-a752-0d252ef8a2e7.png)
+
+37. Drag and Drop the Row and set the layout as 7 Cells
+![image](https://user-images.githubusercontent.com/114897342/196400979-ce55bb82-428f-451d-957f-9d379c829fea.png)
+
+38. Drag and Drop "List Section Header" in each of these cells as show below
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
