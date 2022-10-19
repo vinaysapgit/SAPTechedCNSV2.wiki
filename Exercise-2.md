@@ -12,13 +12,13 @@ The hands-on session will involve two exercises.
 
 ## Embed a pre-delivered Mashup in SAP Sales and Service Cloud Version 2 
 
-1. log in to SAP Service Cloud Version 2 or SAP Sales Cloud Version 2.
+1. Log in to SAP Service Cloud Version 2 or SAP Sales Cloud Version 2.
 
 2. Navigate to the module switcher, and choose Agent Desktop.
 
 3. A new tab opens, displaying the Agent Desktop.
 
-4. Search for Account
+4. Search the Account.
 
 5. Click on "Confirm" button for the account name.
 
@@ -40,15 +40,15 @@ The hands-on session will involve two exercises.
 
 14. Click on the Edit (pencil icon) in the tabs section. 
 
-15. "Edit Tabs" pop up would be displayed. Here, click on the "Create Tab" icon.
+15. "Edit Tabs" popup would be displayed. Here, click on the "Create Tab" icon.
 
 16. Add new tab name and click ">" button. 
 
-17. Check the "Show on Event Trigger" checkbox and select the event we added in Step 12. Then click "Apply".
+17. Check the "Show on Event Trigger" checkbox and select the Event we added in Step 12. Then click "Apply".
 
 18. The new tab will be added.
 
-19. Click on the newly add tab in the above step and Click on the Edit (pencil icon) inside the tab.
+19. Click on the newly added tab in the above step and Click on the Edit (pencil icon) inside the tab.
 
 20. "Configure Tab" pop up will be displayed. Click on the ">" for Add Mashup. 
 
@@ -62,4 +62,4 @@ The hands-on session will involve two exercises.
 
 25. End the Adaptation mode. 
 
-26. Now, when you click on the new button we added in step 13 then the new tab which we added in step 18 will be displayed along with the selected Mashup.
+26. Now, when you click on the new button we added in step 13 then the new tab which we added in step 18 will be displayed along with the selected Mashup. Your Mashup is embedded!!!
