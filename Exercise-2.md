@@ -28,7 +28,7 @@ The hands-on session will involve two exercises.
 
 8. Click on the User Profile -> Adaptation. 
 
-9.The application will be displayed in adaptation mode.
+9. The application will be displayed in adaptation mode.
 
 10. Click on the Edit (pencil icon) in "What would you like to do?" section.
 
